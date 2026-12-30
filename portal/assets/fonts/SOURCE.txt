@@ -1,0 +1,6 @@
+These four files are builds of Barlow and Barlow Condensed (github.com/jpt/barlow),
+used under the SIL Open Font License in OFL.txt.
+
+Two changes were made with fontTools: the tabular figures (tnum) are the default digits,
+because Qt 5 cannot switch OpenType features on, and each weight is its own family, so
+Windows, macOS and Linux all resolve the same file.
