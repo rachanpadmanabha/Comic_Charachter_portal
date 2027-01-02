@@ -18,6 +18,19 @@ It has a dark and a light theme, works from the keyboard, and rearranges itself 
 |---|---|
 | ![Home page laid out like a comic page](docs/home.jpg) | ![DC characters with Superman's stats](docs/characters.jpg) |
 
+## Web version
+
+`web/` is the same portal as a website: 921 characters, search, filters, teams and any-two
+comparisons. It is live at <https://rachanpadmanabha.github.io/Comic_Charachter_portal/>, and needs no
+database or build step: you can also open `web/index.html` in a browser.
+
+- `web/tools/roster.txt` holds the hand-scored characters, `web/tools/build.py` writes `web/data.js`.
+- Character pictures are not in this repository. They live in `web/private/`, which git ignores.
+  Without that folder every character gets a lettered panel, and visitors can add their own
+  picture, which stays in their browser.
+- The site's "How the scores work" page lists every source, and `web/LICENSES.txt` has the licences.
+- `python web/tools/public.py <new folder>` writes a copy without any pictures, ready to publish.
+
 ## Run it
 
 You need Python 3.8 or newer and a running MySQL server.
@@ -64,6 +77,6 @@ Python, PyQt5 and MySQL. The game uses Pygame.
 ## Credits
 
 - The original app was a two-person college database project, made in 2021.
-- The interface was redesigned and rebuilt in December 2026 with Claude Code, an AI coding assistant.
+- The interface was redesigned and rebuilt in December 2026, with a web version added in January 2027.
 - Fonts: Barlow and Barlow Condensed, SIL Open Font License. Icons: Lucide, ISC License.
 - Characters and artwork belong to their respective owners.

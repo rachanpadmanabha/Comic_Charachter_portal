@@ -1,0 +1,529 @@
+# Hand-scored characters: everyone the comics database does not cover.
+# name | name in the picture source, if different | intelligence strength speed durability power combat | side | known for
+# side: h hero, v villain, n neither. Scores use the superhero-api scale, anchored on its own entries:
+# Batman 81 40 29 55 63 90, Spider-Man 90 55 67 75 74 85, Goku 56 100 75 90 100 100, Naruto 50 80 32 80 100 100.
+# A leading "#1033" ties a line to a character from the original 117.
+
+@ anime | Demon Slayer | 2016
+#1033 Gyomei Himejima||75 70 48 72 66 97|h|The Stone Hashira, strongest of the nine, who fights blind with a spiked flail and axe
+#1034 Giyu Tomioka||70 42 55 55 60 92|h|The Water Hashira and creator of the eleventh form, Dead Calm
+#1035 Shinobu Kocho||92 15 62 35 52 85|h|The Insect Hashira, who kills demons with wisteria poison instead of beheading them
+#1036 Mitsuri Kanroji||55 60 58 55 56 84|h|The Love Hashira, with eight times normal muscle density and a whip-like sword
+#1037 Tengen Uzui||76 52 60 62 58 88|h|The Sound Hashira, a former shinobi who fights with two giant cleavers
+#1038 Obanai Iguro||72 36 57 48 57 89|h|The Serpent Hashira, whose blade bends around its target
+#1039 Kyojuro Rengoku||72 48 57 64 62 92|h|The Flame Hashira, who held Akaza until dawn aboard the Mugen Train
+#1040 Sanemi Shinazugawa||62 50 58 65 60 92|h|The Wind Hashira, whose rare blood makes demons drunk
+#1041 Muichiro Tokito||80 38 59 50 60 90|h|The Mist Hashira, who took the rank two months after picking up a sword
+#2024 Kokushibo||84 70 72 90 82 98|v|Upper Rank One, a Moon Breathing swordsman more than four centuries old
+#2025 Doma||78 60 65 88 78 85|v|Upper Rank Two, leader of a cult and master of freezing ice
+#2026 Akaza||62 68 68 90 74 95|v|Upper Rank Three, a martial artist who reads his opponent's fighting spirit
+#2027 Hantengu||55 55 55 88 72 72|v|Upper Rank Four, who splits into emotions each time he is cut
+#2028 Gyokko||66 52 62 78 68 70|v|Upper Rank Five, who travels between porcelain vases
+#2029 Kaigaku||50 42 58 72 60 76|v|Zenitsu's former fellow student, who became an Upper Rank demon
+Tanjiro Kamado||70 45 56 62 62 88|h|A charcoal seller's son who swore to make his sister human again
+Nezuko Kamado||40 55 58 85 62 62|h|A demon who protects people, with blood that burns other demons
+Zenitsu Agatsuma||52 28 66 44 54 82|h|Knows a single Thunder Breathing form and is deadly with it while asleep
+Inosuke Hashibira||35 46 54 58 50 84|h|Raised by boars and fights with two chipped swords in a style he invented
+Kanao Tsuyuri||66 26 56 42 50 84|h|Shinobu's apprentice, whose eyesight reads the smallest muscle movement
+Genya Shinazugawa||50 45 42 62 50 66|h|Borrows a demon's strength by eating part of it
+Muzan Kibutsuji||92 82 78 98 93 88|v|The first demon, and the source of every other one
+Tamayo||97 30 35 72 58 30|h|A demon doctor who spent centuries working on a cure
+Yushiro||70 30 40 70 48 32|h|The only demon Tamayo ever made, able to hide people from sight
+Sakonji Urokodaki||80 26 40 38 44 82|h|A former Water Hashira who trained Giyu and Tanjiro
+Sabito||64 30 44 38 42 82|h|The boy who saved everyone at his Final Selection except himself
+Rui||64 46 56 74 60 62|v|Lower Rank Five, who built a family out of fear and steel thread
+Enmu||76 32 40 76 62 34|v|Lower Rank One, who traps a whole train inside pleasant dreams
+Daki||44 48 60 80 62 66|v|Half of Upper Rank Six, a courtesan who strikes with razor sashes
+Gyutaro||68 56 66 86 70 88|v|The other half of Upper Rank Six, with poisoned sickles of his own blood
+Nakime||70 20 30 72 74 24|v|Plays the biwa that rearranges the Infinity Castle
+Yoriichi Tsugikuni|Yoriichi|80 75 86 74 90 100|h|The first Sun Breathing swordsman, who nearly killed Muzan alone
+Kagaya Ubuyashiki||96 5 8 8 22 10|h|Leads the Demon Slayer Corps while an illness slowly kills him
+Kyogai||48 40 38 66 54 48|v|Spins the rooms of his house by striking the drums in his body
+Susamaru||30 52 44 68 46 50|v|Throws temari balls hard enough to tear through walls
+Yahaba||52 28 42 62 50 42|v|Drags people about with arrows only he can see
+
+@ anime | Bleach | 2001
+#1042 Genryusai Yamamoto||90 78 76 90 99 98|h|Founder of the Gotei 13, whose sword burns as hot as the sun
+#1043 Sui-Feng||72 42 84 52 72 92|h|Second Division captain and head of the stealth force, who kills in two strikes
+#1044 Rojuro Otoribashi||70 46 66 58 68 78|h|Third Division captain whose Bankai attacks through music
+#1045 Retsu Unohana||93 62 74 80 82 99|h|Soul Society's finest healer, and the first Kenpachi
+#1046 Shinji Hirako||82 50 74 62 76 86|h|Fifth Division captain whose sword turns every direction upside down
+#1047 Byakuya Kuchiki||84 54 82 68 85 92|h|Sixth Division captain, whose blade scatters into a thousand petals
+#1048 Sajin Komamura||66 78 58 82 78 82|h|Seventh Division captain, who commands a giant that copies his movements
+#1049 Shunsui Kyoraku||92 60 82 74 88 95|h|Eighth Division captain, whose sword turns children's games deadly
+#1050 Kensei Muguruma||64 66 66 72 73 84|h|Ninth Division captain, who puts explosive force behind a single punch
+#1051 Toshiro Hitsugaya||86 48 74 62 82 84|h|Tenth Division captain, the youngest ever, with the strongest ice sword
+#1052 Kenpachi Zaraki||46 90 76 94 92 99|h|Eleventh Division captain, who wore an eyepatch to make fights last longer
+#1053 Mayuri Kurotsuchi||99 42 58 70 80 68|n|Twelfth Division captain, a scientist with a poison for everyone
+#1054 Rukia Kuchiki||76 30 68 50 74 82|h|Lends Ichigo her power, and later freezes herself to absolute zero
+#2030 Coyote Starrk||80 64 86 78 88 84|v|The first Espada, who split his own soul to stop being alone
+#2031 Baraggan Louisenbairn||82 70 62 86 92 74|v|The second Espada and former king of Hueco Mundo, who ages all he touches
+#2032 Tier Harribel||78 64 78 80 84 86|v|The third Espada, who commands torrents of water and protects her own
+#2033 Ulquiorra Cifer||86 70 84 86 90 90|v|The fourth Espada, and the only one with a second release
+#2034 Nnoitra Gilga||56 74 70 88 78 86|v|The fifth Espada, who claims the hardest skin of them all
+#2035 Luppi Antenor||52 50 60 60 64 62|v|Briefly the sixth Espada, until Grimmjow wanted the number back
+#2036 Grimmjow Jaegerjaquez||60 74 82 80 80 90|v|The sixth Espada, a panther who will not be looked down on
+#2037 Zommari Rureaux||66 56 86 70 74 72|v|The seventh Espada, who takes control of whatever his eyes see
+#2038 Szayelaporro Granz||96 42 56 68 74 48|v|The eighth Espada, a researcher who can be reborn from his victims
+#2039 Aaroniero Arruruerie||64 52 54 62 72 66|v|The ninth Espada, who keeps the powers of every Hollow he has eaten
+Ichigo Kurosaki||58 86 88 88 97 92|h|A Soul Reaper, Hollow, Quincy and human at once
+Orihime Inoue||62 12 30 32 84 30|h|Rejects reality itself to undo any injury
+Yasutora Sado|Yasutora "Chad" Sado|50 72 52 76 62 72|h|Fights with arms that hold the power of his grandfather's people
+Uryu Ishida|Uryū Ishida|92 34 76 52 82 84|h|A Quincy archer who can reverse what has already happened
+Sosuke Aizen|*Sōsuke Aizen|100 78 90 92 98 97|v|A captain who planned his betrayal for a century
+Yoruichi Shihoin|*Yoruichi Shihōin|82 60 95 64 82 95|h|The Flash Goddess, often found as a black cat
+Renji Abarai||52 62 70 72 76 86|h|Sixth Division lieutenant with a segmented, snake-like blade
+
+@ anime | One Piece | 1999
+#1055 Kaido||66 99 72 100 97 97|v|Called the strongest creature alive, and able to become a dragon
+#1056 Monkey D. Luffy||45 96 86 95 97 95|h|Captain of the Straw Hats, whose rubber body turns out to be a god's
+#1057 Shanks||82 92 86 86 92 99|h|The red-haired emperor whose presence alone stops a war
+#1058 Charlotte Linlin||58 99 66 99 96 88|v|Big Mom, who puts pieces of people's souls into objects
+#1059 Marshall D. Teach||80 90 52 90 98 86|v|Blackbeard, the only man with two Devil Fruits
+#2040 Sengoku||94 88 66 86 90 90|n|Former Fleet Admiral, a strategist who becomes a golden Buddha
+#2041 Akainu||74 92 72 94 96 94|v|The Fleet Admiral, a magma man who will go to any length for justice
+#2042 Kizaru||68 84 98 86 94 90|n|An admiral made of light who kicks at light speed
+#2043 Aokiji||76 84 70 88 93 90|n|A former admiral who once froze a sea
+#2044 Monkey D. Garp||54 97 76 92 88 98|n|The Marine hero who cornered the Pirate King with bare fists
+Roronoa Zoro||48 88 76 88 82 98|h|The Straw Hats' swordsman, with three blades and no sense of direction
+Nami||86 14 34 26 68 48|h|A navigator who can draw any sea and call lightning onto it
+Sanji||78 82 86 82 82 92|h|The cook, who fights only with his legs
+Usopp||76 26 32 44 52 54|h|A sniper and liar whose lies tend to come true
+Tony Tony Chopper||88 62 44 60 56 56|h|A reindeer doctor with a form for every problem
+Nico Robin||95 36 34 42 72 66|h|The last person who can read the Poneglyphs
+Franky||84 76 42 82 72 72|h|A cyborg shipwright who runs on cola
+Brook||62 36 74 52 66 84|h|A living skeleton, musician and swordsman
+Jinbe||72 82 56 82 78 90|h|The helmsman, and master of fish-man karate
+Portgas D. Ace|@Other_characters_of_One_Piece.png|58 72 70 72 82 84|h|Luffy's sworn brother, who became fire itself
+Whitebeard|@Other_characters_of_One_Piece.png|78 98 58 94 98 92|n|Edward Newgate, who could crack the sea with one blow
+Monkey D. Dragon|@Other_characters_of_One_Piece.png|94 84 76 84 90 86|n|The most wanted man in the world, and Luffy's father
+Rob Lucci|@Other_characters_of_One_Piece.png|72 80 80 82 78 92|v|A government assassin who becomes a leopard
+Crocodile|@Other_characters_of_One_Piece.png|86 62 62 78 80 76|v|The sand man who nearly stole a kingdom
+Donquixote Doflamingo|@Other_characters_of_One_Piece.png|86 74 74 80 84 84|v|Pulls strings, both real ones and everyone else's
+Enel|@Other_characters_of_One_Piece.png|66 60 98 66 86 66|v|A self-declared god made of lightning
+Buggy|@Four_Emperors.png|46 20 30 52 46 24|v|A clown who keeps being promoted by accident
+
+@ anime | Naruto | 1999
+Naruto Uzumaki||=485|h|The ninja nobody wanted, who became the one everybody followed
+Sasuke Uchiha||86 72 90 72 97 97|n|Last of the Uchiha, with lightning in one hand and a Rinnegan
+Sakura Haruno||86 88 52 72 74 78|h|A medical ninja who can break the ground with a punch
+Kakashi Hatake||92 52 72 58 82 94|h|The copy ninja who knows a thousand techniques
+Tsunade||88 90 54 88 80 82|h|The Fifth Hokage, a healer with monstrous strength
+Shikamaru Nara||97 24 42 38 60 64|h|Wins with shadows, and by thinking ten moves ahead
+Kiba Inuzuka||42 46 62 46 50 64|h|Fights in step with his dog, Akamaru
+Choji Akimichi||46 80 36 72 62 62|h|Turns calories into enormous size
+Sai||70 34 54 40 58 72|h|His ink drawings climb off the page to fight
+Ino Yamanaka||70 24 42 34 58 50|h|Takes over other people's minds
+Rock Lee||48 66 82 62 48 92|h|Cannot use ninjutsu, so he trained until it did not matter
+Might Guy||58 94 94 74 90 98|h|Opens all eight gates, at the cost of his life
+Hinata Hyuga||62 34 50 42 58 74|h|Sees nearly everything and strikes at chakra itself
+Tenten||58 30 44 38 42 70|h|Carries an armoury in a scroll
+Kabuto Yakushi||95 46 60 78 82 74|v|A spy and medic who raised an army of the dead
+Neji Hyuga||82 38 62 46 62 88|h|The genius of the Hyuga branch house
+Shino Aburame||80 26 42 42 56 62|h|Home to thousands of chakra-eating insects
+Gaara||82 62 52 84 84 72|h|The Kazekage, shielded by sand that moves on its own
+Orochimaru||97 56 66 90 86 84|v|Traded bodies for centuries to learn every technique
+Killer Bee||60 84 76 84 90 92|h|A rapping swordsman in perfect harmony with the Eight-Tails
+Minato Namikaze||92 50 97 52 88 94|h|The Yellow Flash, fastest ninja of his time
+Madara Uchiha|Madara Uchiha|92 90 88 94 100 99|v|Fought the whole Shinobi Alliance alone, and enjoyed it
+Hiruzen Sarutobi||93 48 54 50 82 90|h|The Third Hokage, known as the Professor
+Itachi Uchiha||97 46 78 46 90 94|n|Carried the worst secret in the village to his grave
+Hashirama Senju||82 88 74 94 99 95|h|The First Hokage, who grew forests in battle
+Tobirama Senju||95 50 92 62 86 92|h|The Second Hokage, who invented half the forbidden techniques
+Kushina Uzumaki||62 54 54 74 76 68|h|Naruto's mother, with chains that can hold a tailed beast
+Suigetsu Hozuki|Suigetsu Kozuki|54 56 50 74 56 72|n|A swordsman who can turn to water
+Jugo|Juugo|44 76 58 76 68 64|n|The source of Orochimaru's curse marks
+Karin||74 20 40 56 50 32|n|Senses chakra for miles, and heals whoever bites her
+
+@ anime | Dragon Ball | 1984
+Goku||=289|h|A Saiyan sent to destroy Earth, who decided to train on it instead
+Vegeta||=686|h|The prince of all Saiyans, forever one step behind Goku
+Gohan||92 98 90 92 98 86|h|Goku's son, a scholar with more potential than anyone
+Piccolo||84 92 86 92 90 92|h|A Namekian demon king turned babysitter
+Krillin||62 62 72 60 72 84|h|The strongest ordinary human alive
+Bulma||100 6 6 10 20 12|h|Invented the Dragon Radar at sixteen
+Frieza|Freezer|82 97 94 97 99 84|v|The emperor who destroyed the Saiyan homeworld
+Cell|Celula|86 97 92 98 97 88|v|Built from the cells of the best fighters on Earth
+Majin Buu||26 98 84 100 98 72|n|An ancient being made of pink, regenerating magic
+Future Trunks||80 94 90 88 94 90|h|Came back from a ruined future with a sword and a warning
+Gotenks||46 95 92 90 95 72|h|Two boys fused into one overconfident fighter
+Tien Shinhan|Tenshinhan|68 60 70 62 74 90|h|A three-eyed martial artist who never stops training
+Yamcha||54 46 60 42 54 72|h|A desert bandit turned baseball star
+Master Roshi||84 50 60 56 74 94|h|The Turtle Hermit, inventor of the Kamehameha
+Chi-Chi||62 32 34 30 28 60|h|The Ox-King's daughter, and the one person Goku fears
+Bardock||64 84 82 82 84 88|h|Goku's father, who defied Frieza alone
+Raditz||46 76 74 74 74 72|v|Goku's brother, who brought the truth and then the trouble
+Android 17||76 95 90 95 93 92|h|An unwilling cyborg who became a park ranger, then saved everything
+Android 18||78 88 86 88 86 88|h|Never gets tired, because her energy never runs out
+Android 16||72 88 76 90 86 74|h|A giant who loves birds more than fighting
+Dr. Gero|Android 20 (Dr. Gero)|100 64 62 66 66 48|v|Turned himself into an android for revenge
+Captain Ginyu|Ginyu|60 78 78 74 82 78|v|Swaps bodies, and poses while doing it
+Zarbon||70 72 72 70 70 70|v|Hides an ugly transformation behind good looks
+Dodoria||42 70 64 68 66 58|v|Frieza's blunt instrument
+Dende||70 14 24 30 74 10|h|Earth's guardian, who can heal almost anything
+Beerus|Bills|72 100 97 100 100 97|n|The God of Destruction, woken by the smell of good food
+Whis||97 100 100 100 100 100|n|The angel who trains a God of Destruction
+Jiren||66 100 97 99 99 97|n|Universe 11's strongest, who trained beyond the gods
+Toppo||70 97 88 96 96 88|h|Pride Trooper leader in line to become a destroyer
+Dyspo||50 84 98 82 82 82|h|A Pride Trooper too fast to see
+Broly||38 100 92 99 99 78|n|A gentle Saiyan whose anger has no ceiling
+Gogeta||84 100 99 99 100 98|h|Goku and Vegeta fused by dance
+Vegito|Vegetto|84 100 98 99 100 98|h|Goku and Vegeta fused by earring
+Janemba||34 97 90 97 97 80|v|Pure evil that bends reality around itself
+Babidi||78 6 12 10 80 8|v|A wizard who feeds on the evil in other people
+Mr. Satan||40 18 14 16 8 30|h|World champion, and the luckiest man on Earth
+Zeno||40 100 60 100 100 5|n|The Omni-King, who erases universes when bored
+Hit|%tv|74 90 97 86 92 97|n|An assassin who skips fractions of a second
+Frost|%tv|76 88 84 88 86 76|v|Universe 6's hero of the people, until he was found out
+Videl|%tv|62 24 30 26 22 58|h|Worked out the Great Saiyaman's secret in a week
+
+@ anime | Jujutsu Kaisen | 2018
+Satoru Gojo|Satoru Gojō|94 86 97 97 99 98|h|The strongest sorcerer, whom nothing can quite reach
+Ryomen Sukuna|Ryomen Sakuna|93 92 92 94 99 99|v|The King of Curses, in pieces for a thousand years
+Yuji Itadori||56 84 78 84 76 90|h|Swallowed a cursed finger to save his friends
+Megumi Fushiguro||84 52 64 58 80 80|h|Calls shadow beasts to fight alongside him
+Nobara Kugisaki||62 36 46 52 62 74|h|Uses a hammer, nails and a straw doll
+Mahito||80 66 74 90 86 76|v|A curse born of human hatred who reshapes souls
+Maki Zen'in||70 90 92 86 48 97|h|Has almost no cursed energy, and a body to match anyone's
+Kento Nanami||80 72 64 68 70 86|h|Left an office job for sorcery because both were bad
+Panda||62 74 54 74 56 72|h|Not a panda
+Suguru Geto||90 64 66 62 90 86|v|Swallows curses and commands thousands of them
+Aoi Todo||86 84 76 78 72 94|h|Swaps places with a clap, and asks what your type is
+Jogo||70 64 82 70 92 72|v|A volcano with a temper
+Choso||70 64 68 74 76 80|h|Controls his blood, and would do anything for his brothers
+Toge Inumaki||64 30 54 40 76 62|h|Speaks only in rice ball fillings, because his words are commands
+Mei Mei||82 66 62 54 60 82|n|Fights with crows, for the right price
+Mechamaru|Ultimate Mechamaru|88 62 52 66 74 62|h|Pilots a puppet army from far away
+Hanami||62 78 66 88 82 70|v|A forest spirit who wants the planet back
+Naobito Zen'in||76 58 93 54 74 86|n|Moves in frames of animation, 24 to the second
+Dagon||56 60 58 74 86 54|v|An ocean curse with a beach for a domain
+Yuki Tsukumo||90 86 76 74 92 88|h|A special grade who would rather end curses than fight them
+Yuta Okkotsu||82 74 78 84 96 92|h|Copies techniques with the help of his first love's spirit
+Naoya Zen'in||66 64 95 60 78 84|v|Fast, talented, and hard to like
+
+@ anime | Attack on Titan | 2009
+Eren Jaeger||64 92 54 92 95 76|n|Wanted to see the sea, and then to flatten what lay beyond it
+Mikasa Ackerman||66 40 58 48 40 97|h|Worth a hundred soldiers, by official count
+Armin Arlert||96 90 24 82 90 34|h|Wins battles by talking, and then by exploding
+
+@ anime | My Hero Academia | 2014
+Izuku Midoriya||88 92 86 72 92 82|h|Born without a power, then handed the greatest one
+Katsuki Bakugo|Katsuki Bakugou|84 62 80 66 82 92|h|Sweats explosives and hates losing
+Shoto Todoroki||78 54 62 64 86 82|h|Half ice, half fire
+Ochaco Uraraka|Ochako Uraraka|62 32 48 44 62 66|h|Removes gravity with a touch
+Tenya Iida||74 52 80 56 56 72|h|Has engines in his legs and rules for everything
+All Might||72 100 90 92 95 94|h|The Symbol of Peace, whose punches change the weather
+
+@ anime | One-Punch Man | 2009
+Saitama||=502|h|A hero for fun who is bored of winning with one punch
+Genos||80 84 84 80 84 76|h|A cyborg looking for someone stronger to learn from
+
+@ anime | Fullmetal Alchemist | 2001
+Edward Elric||95 46 46 52 76 82|h|The youngest State Alchemist, and do not call him short
+Alphonse Elric||90 66 40 82 72 80|h|A soul bound to a suit of armour
+Roy Mustang||92 26 34 42 84 74|h|Sets the air on fire with a snap of his fingers
+Scar||72 58 54 58 66 90|n|Hunts State Alchemists with a tattooed arm that breaks matter
+Mei Chang|May Chang|76 30 50 36 56 74|h|A princess who reads the flow of the earth
+Ling Yao||80 58 62 70 60 86|n|A prince who shares his body with Greed
+
+@ anime | Black Clover | 2015
+Asta||44 88 82 84 86 92|h|Has no magic at all, and a sword that cancels everyone else's
+Yuno||80 62 86 64 93 82|h|Chosen by the wind spirit and by a four-leaf grimoire
+Noelle Silva||64 54 76 70 84 74|h|A royal who could not aim, until she could
+Yami Sukehiro||62 82 76 80 86 95|h|Captain of the Black Bulls, who cuts through dimensions
+Julius Novachrono||94 56 92 72 97 88|h|The Wizard King, who spends stolen time
+Mereoleona Vermillion||68 88 86 84 90 96|h|The lioness, who fights with hundreds of fists of flame
+Fuegoleon Vermillion||82 68 72 72 87 88|h|Captain of the Crimson Lions, backed by a fire spirit
+Nozel Silva||82 56 74 68 85 86|h|Captain of the Silver Eagles, with mercury at his command
+Charlotte Roselei||80 46 62 60 80 84|h|Captain of the Blue Rose Knights, ruled by briars
+William Vangeance||86 44 58 62 86 76|n|Grows the World Tree, and hides another man's soul
+Luck Voltia||48 58 88 58 72 88|h|Smiles all the way through a fight
+Magna Swing||46 52 54 56 58 74|h|Beat a monster with fireballs and stubbornness
+Vanessa Enoteca||70 20 36 36 88 40|h|A witch whose red cat rewrites fate
+Finral Roulacase||68 22 62 36 72 34|h|Opens portals anywhere, mostly to run away
+Charmy Pappitson||34 78 46 66 84 62|h|Eats constantly, and has a wolf to help
+Nacht Faust||86 62 88 68 87 88|h|A vice-captain who walks through shadows with four devils
+Licht||84 60 88 70 94 92|n|Leader of the elves, and first owner of Asta's swords
+Rhya||76 48 62 56 78 64|n|Called the Disloyal, he copies any magic he touches
+
+@ anime | Fairy Tail | 2006
+Natsu Dragneel||38 88 78 88 93 88|h|Raised by a dragon, and eats fire
+Gray Fullbuster||68 64 66 70 84 84|h|An ice mage who keeps losing his shirt
+Erza Scarlet||80 76 78 78 88 97|h|Changes armour and weapons in mid-swing
+Lucy Heartfilia||82 24 42 44 76 52|h|Calls the spirits of the zodiac with golden keys
+Wendy Marvell|Marvell, Wendy|68 38 68 50 78 58|h|The sky dragon slayer, a healer who learned to hit back
+Happy||46 10 62 30 20 14|h|A flying blue cat with strong views on fish
+Sting Eucliffe||52 68 72 68 82 82|h|The white dragon slayer of Sabertooth
+Rogue Cheney||72 62 74 66 82 82|h|The shadow dragon slayer, haunted by his own future
+Cana Alberona||62 26 38 42 64 54|h|Fights with cards, usually holding a barrel
+Yukino Aguria||70 18 36 36 72 42|h|Holds the last two golden keys
+Igneel||78 97 86 96 96 86|h|The fire dragon king who taught Natsu everything
+Acnologia||74 99 92 99 99 92|v|A dragon slayer who became the dragon of the apocalypse
+Mard Geer||86 74 74 80 90 82|v|The underworld king of the guild Tartaros
+
+@ anime | JoJo's Bizarre Adventure | 1987
+Jotaro Kujo||92 86 95 66 92 92|h|Star Platinum punches faster than time moves
+Joseph Joestar||94 56 50 60 62 82|h|Tells you what you are about to say, then wins
+Jonathan Joestar||76 62 48 62 60 82|h|The first JoJo, a gentleman with the power of the sun
+Josuke Higashikata||76 82 82 62 84 82|h|Fixes anything he breaks, except himself
+Giorno Giovanna||90 62 76 60 98 80|h|Gives life, and returns every action to zero
+Jolyne Cujoh||82 70 74 62 72 86|h|Unravels herself into string to escape prison
+Dio Brando||90 90 95 92 96 86|v|A vampire who stops time
+Jean Pierre Polnareff|Jean-Pierre Polnareff|54 42 84 54 62 86|h|A French swordsman with terrible luck in toilets
+Noriaki Kakyoin||88 34 64 42 68 74|h|Fights with emeralds at a distance
+Muhammad Avdol|Mohammed Avdol|78 50 58 54 78 78|h|A fortune teller who controls flame
+Iggy||62 26 56 34 62 56|h|A dog who likes coffee gum and hates people
+Bruno Bucciarati||86 60 74 60 74 86|h|Puts zips in anything, including people
+Guido Mista||52 28 62 50 60 82|h|Six bullets with minds of their own, and never four
+Yoshikage Kira||88 56 62 54 88 62|v|Only wants a quiet life, and that is the problem
+Diavolo||80 86 84 66 93 82|v|Erases moments and leaves everyone else confused
+Enrico Pucci||90 62 99 62 95 72|v|A priest who sped up time until the universe ended
+Rohan Kishibe||88 24 58 36 76 52|h|A manga artist who reads people like books
+Lisa Lisa||82 42 56 48 56 92|h|The best Hamon teacher of her age
+Caesar Zeppeli|Caesar Anthonio Zeppeli|70 40 50 48 56 80|h|Turns soap bubbles into blades
+
+@ anime | Chainsaw Man | 2018
+Denji||24 76 66 94 84 74|h|A boy with chainsaws and very modest dreams
+Makima||97 76 74 98 97 80|v|Everyone likes her. That is how it works
+Aki Hayakawa||72 34 42 42 64 76|h|Trades years of his life for each fight
+Power||18 64 60 72 70 60|n|A blood fiend who claims to have invented everything
+
+@ anime | Mob Psycho 100 | 2012
+Mob|Shigeo Kageyama|46 82 76 84 99 42|h|Shigeo Kageyama, a quiet boy whose feelings are measured in percent
+Reigen Arataka|Arataka Reigen|84 18 18 22 4 30|h|No powers whatsoever, and somehow the best teacher Mob could have
+Ritsu Kageyama||80 36 46 42 72 46|h|Mob's brother, who got what he wished for
+Dimple|Ekubo|62 42 48 62 62 40|n|A spirit who wants to be a god and settles for friends
+
+@ anime | The Seven Deadly Sins | 2012
+Meliodas||68 92 90 92 96 96|h|The Dragon's Sin, who sends back double whatever he is hit with
+Ban||54 86 88 97 84 88|h|The Fox's Sin, unable to die
+King||72 34 60 50 92 64|h|The Grizzly's Sin, whose spear takes ten forms
+Diane||48 96 50 88 84 78|h|The Serpent's Sin, a giant who moves the land
+Gowther||92 48 62 74 84 56|h|The Goat's Sin, who rewrites memories
+Merlin||100 30 62 76 97 50|h|The Boar's Sin, whose spells never expire
+Escanor||64 99 68 95 98 82|h|The Lion's Sin, strongest at noon and timid at night
+Hawk||30 34 36 52 16 24|h|Captain of the scraps disposal knights, and a pig
+Gilthunder||70 60 72 62 76 84|h|A holy knight of lightning
+Hendrickson||82 64 66 70 78 82|v|A holy knight who experimented with demon blood
+
+@ anime | Berserk | 1989
+Guts||66 66 52 82 50 98|h|The Black Swordsman, carrying a slab of iron too big to be a sword
+Griffith||94 48 62 60 94 96|v|Paid for his dream with everyone who believed in it
+Casca|Caska|70 28 44 40 18 84|h|Commander of the Band of the Hawk
+
+@ anime | Tokyo Ghoul | 2011
+Ken Kaneki||86 78 78 88 84 86|h|A literature student who woke up half ghoul
+Touka Kirishima||64 54 74 58 62 78|h|Serves coffee by day and has wings of crystal
+Shu Tsukiyama|Shuu Tsukiyama|80 60 64 68 64 78|n|The Gourmet, who takes dining too seriously
+Juzo Suzuya|Juuzou Suzuya|58 48 76 62 54 92|h|An investigator with knives sewn into every sleeve
+Rize Kamishiro||60 72 70 88 78 72|v|The binge eater whose organs started it all
+Kisho Arima|Kishou Arima|90 62 86 62 66 99|n|The CCG's reaper, who has never lost
+Yoshimura||86 76 80 82 84 90|h|The café owner who used to be a legend
+Koutarou Amon||68 64 60 66 54 86|h|An investigator who began to ask questions
+Ayato Kirishima||56 56 78 58 64 78|n|Touka's brother, who chose the other side
+
+@ anime | Hunter x Hunter | 1998
+Gon Freecss||44 72 66 72 76 78|h|Went looking for his father and found everything else
+Killua Zoldyck|Killua Zaoldyeck|82 66 88 72 72 92|h|Heir to a family of assassins who would rather have a friend
+Kurapika||92 46 60 52 84 84|h|The last of his clan, with a chain for the people who did it
+Leorio Paradinight||66 44 38 46 46 52|h|Says he wants money, and becomes a doctor
+Hisoka||88 72 76 78 78 96|v|A magician who waits for his opponents to ripen
+
+@ anime | Death Note | 2003
+Light Yagami||99 10 12 10 92 14|v|A top student with a notebook that kills
+L||100 20 24 12 10 48|h|The world's best detective, powered by sugar
+Ryuk||54 40 62 99 92 20|n|A death god who was bored
+Near||98 5 6 8 8 6|h|L's successor, who solves it while playing with toys
+Misa Amane||34 8 12 10 90 8|v|A model who sees your name above your head
+
+@ anime | Code Geass | 2006
+Lelouch vi Britannia|Lelouch vi Britannia/ZERO|99 8 12 14 92 26|n|An exiled prince who can order anyone to do anything, once
+Suzaku Kururugi||64 48 66 52 50 94|h|A soldier who cannot let himself die
+C.C.||86 18 22 98 74 50|n|An immortal witch with a weakness for pizza
+
+@ anime | Cowboy Bebop | 1998
+Spike Spiegel||78 26 32 36 24 90|h|A bounty hunter who was already dead once
+Jet Black||76 34 20 40 22 72|h|Captain, cook and ex-cop, with a metal arm
+Faye Valentine||72 16 24 24 20 66|h|A gambler with fifty years of debt and no past
+Ed|Edward Wong Hau Pepelu Tivrusky IV|99 6 22 16 14 8|h|The best hacker in the solar system, aged thirteen
+
+@ anime | Inuyasha | 1996
+Inuyasha|InuYasha|40 82 78 86 84 86|h|A half-demon whose sword was made to protect people
+Sesshomaru|Sesshōmaru|84 92 90 92 94 94|n|Inuyasha's brother, a full demon with few words
+Kagome Higurashi||70 14 26 30 78 58|h|Fell down a well into the age of wars
+Miroku||78 34 42 42 74 72|h|A monk with a black hole in his hand
+Sango||70 44 52 44 36 86|h|A demon slayer with a boomerang the size of a door
+Shippo||46 8 32 26 34 14|h|A fox child with more tricks than power
+Naraku||95 78 70 94 92 70|v|Made from a hundred demons and one man's jealousy
+Kikyo|Kikyou|84 24 46 56 88 82|n|A priestess brought back in a body of clay
+Koga|Kouga|48 66 86 64 60 76|n|Leader of the wolf demons, with jewel shards in his legs
+Kagura||70 46 72 64 74 72|n|Commands the wind and wants only to be free
+
+@ anime | Frieren | 2020
+Frieren||95 20 52 50 96 86|h|An elf mage learning what ten years meant
+Fern||82 18 48 38 82 78|h|Casts simple magic faster than anyone can block it
+Stark||52 78 62 84 56 86|h|A warrior who shakes with fear and never steps back
+
+@ anime | Vinland Saga | 2005
+Thorfinn||70 42 54 56 24 94|h|A warrior who decided he has no enemies
+Askeladd||96 34 38 36 20 94|n|A Viking captain playing a longer game than anyone
+Canute|King Canute|92 18 18 22 20 34|n|A timid prince who set out to build heaven on Earth
+Thors|Thors Snorresson|76 62 52 58 30 99|h|The troll of Jom, who walked away from war
+
+@ anime | Hellsing | 1997
+Alucard||82 92 86 100 97 92|n|A vampire who works for the people who hunt them
+Seras Victoria||56 84 78 88 78 80|h|A police officer turned vampire, with very large guns
+Integra Hellsing|Sir Integra Fairbrook Wingates Hellsing|90 16 16 22 20 66|h|The one person Alucard takes orders from
+Alexander Anderson||62 76 70 90 70 94|n|A priest with endless bayonets
+
+@ anime | Overlord | 2010
+Ainz Ooal Gown||80 66 60 88 98 62|v|An ordinary office worker stuck as an undead king
+Albedo||90 88 70 96 80 86|v|Guardian overseer in armour that takes any blow
+Demiurge||98 72 72 80 82 70|v|A strategist who thinks his master is ten steps ahead
+Shalltear Bloodfallen||46 88 88 88 90 94|v|A vampire, and the strongest floor guardian in single combat
+Cocytus||64 88 72 88 76 96|n|A frost insect who values honour
+Sebas Tian||80 92 84 86 74 95|n|A butler with a strict sense of justice
+
+@ anime | Re:Zero | 2012
+Emilia||68 44 46 54 86 62|h|A half-elf with a spirit contract and a claim to the throne
+Rem||66 70 64 68 72 82|h|An oni maid with a flail
+Ram||80 36 62 40 78 76|h|Rem's sister, who lost a horn and kept the attitude
+Beatrice||92 12 46 62 90 44|h|The spirit of the forbidden library
+Subaru Natsuki||60 18 20 24 60 24|h|Starts again every time he dies
+Reinhard van Astrea||80 97 97 97 98 100|h|The Sword Saint, blessed in every way there is
+
+@ anime | That Time I Got Reincarnated as a Slime | 2013
+Rimuru Tempest||92 88 92 97 99 86|h|A slime who built a nation by being nice
+Veldora Tempest||52 97 92 98 99 78|h|A storm dragon who discovered manga
+Milim Nava|Milim|42 100 97 99 99 92|n|A demon lord who destroys countries when upset
+Benimaru||76 82 84 82 92 92|h|The ogre general of Tempest's army
+Shion||28 90 78 90 84 86|h|A secretary whose cooking is a weapon
+Souei|Soei|82 66 90 70 80 90|h|A spy who can be in several places
+Diablo||97 86 94 94 97 95|n|A primordial demon who applied to be a butler
+Guy Crimson|Guy|92 99 97 99 100 99|n|The first and strongest demon lord
+Shizu||74 48 60 56 80 88|h|A hero who carried a fire spirit for her whole life
+Clayman||80 48 58 62 72 46|v|A demon lord who mistook himself for the puppeteer
+Hinata Sakaguchi|Hinata|92 62 88 64 88 97|n|A holy knight who learns whatever she sees
+Leon Cromwell||82 72 88 78 93 95|n|A former hero among the demon lords
+
+@ anime | Fire Force | 2015
+Shinra Kusakabe|Shinra "Devil" Kusakabe|54 62 97 62 86 80|h|Flies on flames from his feet, and smiles when nervous
+Arthur Boyle|Arthur "The Knight King" Boyle|10 72 78 74 82 92|h|Believes he is a knight, and gets stronger the more he does
+Akitaru Obi|Akitaru Oubi|76 64 38 60 16 82|h|A captain with no powers who trains until it evens out
+Maki Oze||64 58 48 56 62 84|h|A soldier who bends other people's fire
+Takehisa Hinawa||86 30 36 38 62 84|h|Controls how fast a bullet flies
+
+@ anime | Hell's Paradise | 2018
+Gabimaru||76 62 74 78 66 95|h|A ninja who cannot die because he misses his wife
+Sagiri|Sagiri|78 32 48 42 48 88|h|An executioner learning what strength is
+Yuzuriha||82 32 62 48 50 76|n|A kunoichi who looks after herself first
+Shion||80 40 62 48 54 94|h|A blind swordsman and teacher
+Chobe Aza|Choubei Aza|62 62 62 80 62 82|n|A bandit king who adapts to anything
+
+@ anime | Mashle | 2020
+Mash Burnedead||14 98 92 92 20 90|h|Has no magic in a world of wizards, so he does push-ups
+Lance Crown||82 48 54 54 80 76|h|Controls gravity, and adores his sister
+Dot Barrett||40 56 52 64 72 72|h|Gets stronger whenever he is heartbroken
+Rayne Ames||86 54 66 60 86 88|h|A divine visionary with swords and rabbits
+Innocent Zero||96 78 90 97 97 86|v|A dark sorcerer who wants to live forever
+
+@ anime | Blue Exorcist | 2009
+Rin Okumura||32 78 70 86 86 80|h|The son of Satan who wants to be an exorcist
+Yukio Okumura||94 34 54 46 56 88|h|Rin's younger twin, and his teacher
+Mephisto Pheles||98 56 88 96 97 72|n|A demon king in a top hat who bends time
+Shura Kirigakure||72 52 64 56 64 92|h|A swordswoman who keeps her blade in her chest
+Amaimon||46 86 80 90 86 82|v|The king of earth, and permanently bored
+
+@ anime | Kaiju No. 8 | 2020
+Kafka Hibino|Kafka Hibino / Kaiju No.8|62 97 82 94 92 72|h|Cleaned up dead monsters until he became one
+Kikoru Shinomiya||82 76 76 66 74 88|h|A prodigy with an axe and a famous father
+Mina Ashiro||84 48 50 52 86 76|h|A captain who kills giants from a mile away
+Soshiro Hoshina||78 62 84 60 68 97|h|A vice-captain who still prefers swords
+
+@ anime | More anime | 
+Momo Ayase|%Dandadan|68 20 32 30 74 52|h|Believes in ghosts and can grab them, from Dandadan
+Okarun|Ken Takakura / Okarun|66 66 90 60 76 62|h|Borrowed a speeding granny's curse, from Dandadan
+Taro Sakamoto||86 58 70 62 20 98|h|A retired hitman who runs a corner shop, from Sakamoto Days
+Shin Asakura||70 32 48 40 46 76|h|Reads minds and stacks shelves, from Sakamoto Days
+Baki Hanma||58 66 62 72 24 98|h|Trains to beat the strongest man alive, his father, from Baki
+Saber||74 82 78 76 92 97|h|King Arthur, answering a summons, from Fate/Zero
+Gilgamesh||86 66 62 64 99 76|v|The oldest king, who owns every treasure, from Fate/Zero
+Kiritsugu Emiya||94 32 74 40 56 92|n|Tried to save everyone by arithmetic, from Fate/Zero
+Rider|Rider|76 82 64 76 92 86|h|Alexander the Great, still recruiting, from Fate/Zero
+Akame||64 44 78 46 60 97|h|An assassin whose sword needs one cut, from Akame ga Kill
+Tatsumi||52 66 66 74 72 84|h|A country swordsman in dragon armour, from Akame ga Kill
+Kirito|Kazuto Kirigaya / Kirito|80 46 84 48 60 95|h|The black swordsman with two blades, from Sword Art Online
+Asuna|Asuna Yuuki|78 36 88 44 54 90|h|The Flash of Aincrad, from Sword Art Online
+Senku Ishigami||100 8 12 22 14 8|h|Rebuilding science from stone, from Dr. Stone
+Tsukasa Shishio||82 52 50 54 18 94|n|The strongest high schooler, from Dr. Stone
+Koro-sensei||97 80 97 92 90 88|n|A teacher whose class must kill him by March, from Assassination Classroom
+Nagisa Shiota||74 18 30 24 14 82|h|Quiet, polite and a natural assassin, from Assassination Classroom
+Karma Akabane||90 32 34 32 14 84|h|Clever, violent and top of the class, from Assassination Classroom
+Ranma Saotome|Saotome Ranma|54 48 60 62 44 92|h|Cold water changes him, from Ranma ½
+Ryoga Hibiki||28 62 46 76 46 86|h|Strong, lost, and sometimes a piglet, from Ranma ½
+
+@ manhwa | Tower of God | 2010
+#1060 Grace Mirchea Luslec||88 84 84 88 95 90|n|One of FUG's leaders, and a Slayer feared by the great families
+#1061 Baylord Yama||62 92 82 92 90 92|n|A FUG Slayer who leads a pack of canine people
+#1062 White||76 86 88 84 92 97|v|A Slayer who grew by devouring souls, with a sword in hand
+#1063 Karaka||74 74 78 78 86 82|n|The youngest Slayer of FUG, hidden behind his armour
+#1064 Khel Hellam||80 76 74 78 88 82|n|A FUG Slayer with his own private army
+#1065 Jinsung Ha||82 92 88 88 90 97|n|The High Ranker of the Ha family who taught Viole to fight
+#1066 Jue Viole Grace|Yoru / Jue Viole Grace|74 78 80 82 92 82|h|The Twenty-Fifth Bam, who opened the Tower's door himself
+#2045 Jahad||94 99 97 100 100 99|v|King of the Tower, who climbed it first and then shut the way
+#2046 Po Bidau Lyborick Khun||84 78 78 80 88 82|v|A High Ranker serving in Jahad's army
+#2047 Lo Po Bia Yasratcha||70 88 84 90 92 86|v|A corps commander with a great beast at his call
+#2048 Kallavan||78 95 80 97 90 94|v|A corps commander whose body is his best weapon
+#2049 Elpathion||82 80 84 80 88 88|v|A corps commander and master of the sword
+#2050 Mc Cage||72 78 74 80 82 84|v|A commander in the army of Jahad
+#2051 Khun Maschenny Jahad||90 82 92 80 92 92|v|A princess of Jahad who fights with lightning
+Rak Wraithraiser||34 74 56 80 64 78|h|A hunter who calls everyone a turtle
+Khun Aguero Agnes||97 30 42 38 62 50|h|Carries a briefcase, a grudge and a plan
+Rachel|Rachel / Michelle Light|72 10 16 18 34 24|v|Only wanted to see the stars, whoever it cost
+
+@ manhwa | Solo Leveling | 2018
+Sung Jinwoo|Jin Woo Sung|84 97 97 95 99 97|h|The weakest hunter, who was allowed to level up
+Cha Hae-In|Hae In Cha|72 70 84 66 76 92|h|An S-rank swordswoman with a sensitive nose
+Choi Jong-In|Jong In Choi|84 32 52 46 84 70|h|The ultimate soldier, leader of the Hunters Guild
+Baek Yoonho|Yoon Ho Baek|62 76 74 72 72 80|h|Guild master of the White Tiger, who becomes one
+Go Gunhee|Gun Hee Go|86 82 60 52 82 80|h|Chairman of the Hunters Association, with a failing heart
+Woo Jinchul|Jin Chul Woo|78 58 58 56 60 76|h|The Association's most reliable inspector
+Yoo Jinho|Jin Ho Yoo|60 18 18 28 20 20|h|Joined for a guild licence and stayed as a brother
+Sung Jinah|Jin Ah Sung|76 6 8 8 4 4|h|Jinwoo's sister, and his reason to come home
+
+@ dc | |
+#1004 Green Lantern (Hal Jordan)||65 90 62 64 100 78|h|The test pilot chosen by a ring that runs on willpower
+#1011 Blue Beetle (Dan Garrett)||75 60 42 62 64 66|h|The first Blue Beetle, an archaeologist who found a mystic scarab
+#1018 El Diablo||48 26 30 52 80 55|n|Chato Santana, whose tattoos burn with living fire
+#1019 Captain Boomerang||56 14 32 32 34 74|v|Digger Harkness, who never throws the same boomerang twice
+#1020 Katana||66 20 30 34 46 95|h|Tatsu Yamashiro, whose sword holds her husband's soul
+#2007 Ma'alefa'ak||85 97 88 92 98 74|v|The Martian Manhunter's brother, who destroyed his own people
+#2008 Psimon||96 18 26 54 92 38|v|A physicist with a glass skull and a mind that bends others
+#2009 Jinx||62 12 24 30 76 54|v|A sorceress who commands the elements and bad luck
+#2010 Mammoth||12 85 28 84 42 58|v|Half of a pair of siblings, and all of the muscle
+#2011 Gizmo||94 8 18 24 48 34|v|An inventor who can make a weapon from anything
+#2012 Shimmer||55 10 16 24 66 38|v|Mammoth's sister, who turns one element into another
+Terra|%Teen Titans|56 20 38 42 82 54|n|Moves the earth, and could not decide whose side she was on
+Blackfire|%Teen Titans|72 84 70 76 80 78|v|Starfire's older sister, and first in line for trouble
+Trigon|%Teen Titans|88 100 60 100 100 74|v|Raven's father, who rules by devouring worlds
+Brother Blood|%Teen Titans|84 52 42 62 78 68|v|A cult leader who turns loyalty into power
+Clayface|%Harley Quinn|54 76 34 90 72 46|v|An actor who can play absolutely anyone
+Kite Man|%Harley Quinn|30 12 22 16 10 22|v|Hell yeah
+Doctor Psycho|Dr. Psycho|86 8 12 16 80 22|v|A telepath with no manners whatsoever
+Livewire|%Superman: The Animated Series|60 24 80 58 82 50|v|A radio host who became electricity
+Parasite|%Superman: The Animated Series|50 84 54 84 86 50|v|Steals strength and memory by touch
+Toyman|The Toyman|90 10 14 16 46 26|v|Builds toys nobody should play with
+Volcana|%Superman: The Animated Series|54 14 34 46 76 40|v|Makes fire, and would rather be left alone
+
+@ marvel | |
+#1029 Power Man||52 62 38 66 64 70|h|Victor Alvarez, who draws on the strength of the lives lost around him
+#2014 Ebony Maw||94 18 26 42 74 34|v|Thanos's talker, who turns heroes against each other with words
+#2015 Black Dwarf||26 90 34 94 58 78|v|The Black Order's heavy hitter, with a near-unbreakable hide
+#2016 Proxima Midnight||62 80 58 82 74 94|v|The Black Order's spear, which never misses
+#2017 Corvus Glaive||76 76 52 92 72 92|v|Cannot die while the blade of his glaive is whole
+#2018 Supergiant||84 22 42 52 90 46|v|A telepath of the Black Order who feeds on minds
+#2022 Scream||48 74 62 74 72 72|n|Donna Diego, one of five symbiotes grown from Venom
+#2023 Mania||62 76 62 78 74 74|v|The symbiote of Andi Benton, later stolen by the mercenary Lee Price
+Morph|%X-Men '97|66 52 48 54 72 72|h|A shapeshifter who uses it mostly for jokes
+Crossbones|%Avengers Assemble|52 22 22 38 20 86|v|A mercenary who fights for whoever hates Captain America
+Skurge|%Avengers Assemble|38 88 42 86 62 86|v|The Executioner of Asgard, with an axe and regrets
