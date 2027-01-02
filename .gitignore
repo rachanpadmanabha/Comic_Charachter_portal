@@ -1,2 +1,6 @@
 __pycache__/
 *.pyc
+
+# Character pictures belong to their owners: they stay on this computer.
+web/private/
+web/.cache/
